@@ -1,0 +1,3 @@
+/* Minimal reset to keep things tidy */
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+a:focus, button:focus, input:focus { outline: none; }
